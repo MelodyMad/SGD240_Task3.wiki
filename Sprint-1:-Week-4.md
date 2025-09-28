@@ -12,17 +12,17 @@
 <u>Screenshots:</u>
 
 <img width="383" height="215" alt="image" src="https://github.com/user-attachments/assets/f79255ec-2a1c-4a51-9531-040d1aeb64fb" />
-(Game Developers Conference 2021)
+(Game Developers Conference 2021, ‘Death Stranding’: An AI postmortem)
 <br>
 
 <img width="449" height="254" alt="image" src="https://github.com/user-attachments/assets/b922f126-df17-4c49-bbf1-f17fd9c728cb" />
 <img width="433" height="243" alt="image" src="https://github.com/user-attachments/assets/1e24da0d-a98c-47c2-85f9-6f03eb475f80" />
 <img width="424" height="238" alt="image" src="https://github.com/user-attachments/assets/a1fb6585-f1e5-4d59-99aa-6b14114738f2" />
-(Kniberg 2022)
+( Kniberg, H 2022, Minecraft terrain generation in a nutshell)
 <br>
 
 <img width="439" height="248" alt="image" src="https://github.com/user-attachments/assets/be9ab4e7-343b-40df-8336-f07b7645634e" />
-(Steep 2025)
+(IGN 2016, Steep developer gameplay showcase – IGN Live: E3 2016)
 <br>
 <br>
 
@@ -33,7 +33,7 @@ How different games can implement different features and understanding the behin
 I chose these three games because they all demonstrate different features that I want to implement. 
 
 <u>Reflection:</u>
-Understanding each of the game's different systems was extremely interesting, especially the complex AI system and Nav Meshes in Death Stranding. Seeing how Minecraft’s worlds are generated was fascinating and inspiring because it is a popular game that I enjoy playing
+Understanding each of the game's different systems was extremely interesting, especially the complex AI system and Nav Meshes in Death Stranding. Seeing how Minecraft’s worlds are generated was fascinating and inspiring because it is a popular game that I enjoy playing.
 
 <u>Next Steps:</u>
 I will use this researched information to formulate ideas on how to get started with my game and what further research will be required to aid in implementing these features.
