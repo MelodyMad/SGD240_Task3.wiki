@@ -1,8 +1,12 @@
 **Goal:** Finishing touches on the prototype 
 
+<br>
+
 <u>What Should Be Completed:</u>
 -	Finishing touches and uploading
 -	Testing for consistency and scalability with different environment types by replaying the game and using different materials
+
+<br>
 
 <u>How This Impacts Game Development:</u>
 
