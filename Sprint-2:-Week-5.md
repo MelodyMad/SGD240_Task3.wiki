@@ -16,5 +16,6 @@
 -	I learned how to download a new Unity version and how to download and import assets from the Unity asset store.
 
 <u>Next Steps:</u>
+
 My next steps are to implement some basic procedural generation to create a simple terrain by following a YouTube video tutorial.
 
