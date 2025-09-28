@@ -8,10 +8,10 @@
 
 <u>Scripts Created:</u>
 -	A new branch called First-Person_Player was created from the Advanced_Perlin_Noise_Generation Branch
--	CameraHolder: sets the Camera Holder to the Camera Position and therefore attaches the Camera to the Player.
--	PlayerCamera: applies the x-axis and y-axis mouse input to rotate the Player. 
--	PlayerMovement: takes the keyboard input of a (left), d (right), w (forwards), s (backwards) and moves the Player around the world. The player can jump (space bar), and sprint (left shift) and these key binds are customisable, like the movement and jumping characteristics. There is also ground checking and slope handling applied for a smooth feel of the player.
--	FallOffGenerator: allows for a seamless fall off map by creating a map with values where it is black in the centre, allowing for the map to generate as normal. However, white is generated along the edges, preventing any height generation at the edges, with a gradient between the values to create a smooth transition. This is also a Boolean value that can be turned on or off, and the Fall Off Strength can be customised.
+-	_CameraHolder:_ sets the Camera Holder to the Camera Position and therefore attaches the Camera to the Player.
+-	_PlayerCamera:_ applies the x-axis and y-axis mouse input to rotate the Player. 
+-	_PlayerMovement:_ takes the keyboard input of a (left), d (right), w (forwards), s (backwards) and moves the Player around the world. The player can jump (space bar), and sprint (left shift) and these key binds are customisable, like the movement and jumping characteristics. There is also ground checking and slope handling applied for a smooth feel of the player.
+-	_FallOffGenerator:_ allows for a seamless fall off map by creating a map with values where it is black in the centre, allowing for the map to generate as normal. However, white is generated along the edges, preventing any height generation at the edges, with a gradient between the values to create a smooth transition. This is also a Boolean value that can be turned on or off, and the Fall Off Strength can be customised.
 -	A Universal Render Pipeline Unlit Shader was created called Shader, which allows the blending of different textures in the map. There are 5 different textures used that can be changed, which blend together based on their height cut-off value, which can also be customised. 
 
 <u>Objects Created:</u>
@@ -115,4 +115,5 @@ private void Jump()
 
 
 <u>How This Impacts Game Development:</u>
-Having access to these publicly available tutorials allows beginners to create simple games and get started. Without these resources, it is difficult for people to get started and the more people that create games, the more diverse and creative games can be made. I hope that by being able to create this game and show that I followed these YouTube videos will help to inspire others that they can easily create a similar game, and that anyone can achieve this. I hope to show people that it is not too hard, and maybe they can develop from my prototype.
+
+Having access to these publicly available tutorials allows beginners to create simple games and get started. Without these resources, it is difficult for people to get started, and the more people that create games, the more diverse and creative games can be made. I hope that by being able to create this game and show that I followed these YouTube videos will help to inspire others that they can easily create a similar game, and that anyone can achieve this. I hope to show people that it is not too hard, and maybe they can develop from my prototype.
